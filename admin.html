@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم - English Hero</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="admin-page">
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fas fa-crown"></i>
+                <span>لوحة التحكم</span>
+            </div>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="#" id="logout-btn">تسجيل الخروج</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div id="login-section" class="admin-login">
+            <div class="login-box">
+                <h2><i class="fas fa-lock"></i> دخول الأدمن</h2>
+                <form id="admin-login-form">
+                    <div class="form-group">
+                        <label for="username">اسم المستخدم</label>
+                        <input type="text" id="username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">كلمة المرور</label>
+                        <input type="password" id="password" required>
+                    </div>
+                    <button type="submit" class="submit-btn">دخول</button>
+                </form>
+            </div>
+        </div>
+
+        <div id="admin-panel" style="display: none;">
+            <div class="admin-header">
+                <h1>طلبات الشهادات</h1>
+                <div class="admin-stats">
+                    <div class="stat-card">
+                        <span class="stat-number" id="pending-count">0</span>
+                        <span class="stat-label">قيد المراجعة</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" id="approved-count">0</span>
+                        <span class="stat-label">تمت الموافقة</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="certificates-table-container">
+                <table class="certificates-table">
+                    <thead>
+                        <tr>
+                            <th>التاريخ</th>
+                            <th>الاسم الثلاثي</th>
+                            <th>الرقم القومي</th>
+                            <th>وسيلة التواصل</th>
+                            <th>الحالة</th>
+                            <th>الإجراءات</th>
+                        </tr>
+                    </thead>
+                    <tbody id="certificates-list">
+                        <!-- Certificates will be loaded here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <!-- Certificate Preview Modal -->
+    <div id="certificate-preview-modal" class="modal">
+        <div class="modal-content certificate-view">
+            <span class="close">&times;</span>
+            <div id="preview-certificate-content"></div>
+            <div class="modal-actions">
+                <button id="approve-certificate-btn" class="approve-btn">موافقة وإنشاء الشهادة</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

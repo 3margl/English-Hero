@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Hero - بطل اللغة الإنجليزية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>English Hero</span>
+            </div>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#levels">المراحل</a></li>
+                <li><a href="#about">عن الموقع</a></li>
+                <li><a href="admin.html" target="_blank"><i class="fas fa-crown"></i> ADMIN</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>مرحباً بك في <span class="highlight">English Hero</span></h1>
+                <p>رحلة تعلم اللغة الإنجليزية من الصفر حتى الاحتراف</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-number">12</span>
+                        <span class="stat-label">مرحلة تعليمية</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">200+</span>
+                        <span class="stat-label">درس تفاعلي</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">1000+</span>
+                        <span class="stat-label">كلمة ومصطلح</span>
+                    </div>
+                </div>
+                <a href="#levels" class="cta-button">ابدأ رحلتك الآن</a>
+            </div>
+        </section>
+
+        <section id="levels" class="levels">
+            <h2>المراحل التعليمية</h2>
+            <div class="levels-grid" id="levels-grid">
+                <!-- Levels will be loaded here via JavaScript -->
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="about-content">
+                <h2>لماذا English Hero؟</h2>
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-rocket"></i>
+                        <h3>من الصفر للاحتراف</h3>
+                        <p>نبدأ معاً من الأساسيات حتى تتقن اللغة تماماً</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-gamepad"></i>
+                        <h3>تعلم ممتع</h3>
+                        <p>دروس تفاعلية وألعاب تعليمية تجعل التعلم ممتعاً</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-certificate"></i>
+                        <h3>شهادة معتمدة</h3>
+                        <p>احصل على شهادة بإتمام جميع المراحل بنجاح</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificate Request Modal -->
+        <div id="certificate-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2><i class="fas fa-certificate"></i> طلب الشهادة</h2>
+                <p>تهانينا! لقد أكملت جميع المراحل بنجاح. أدخل بياناتك للحصول على الشهادة:</p>
+                <form id="certificate-form">
+                    <div class="form-group">
+                        <label for="fullname">الاسم الثلاثي:</label>
+                        <input type="text" id="fullname" required placeholder="مثال: محمد أحمد عبدالله">
+                    </div>
+                    <div class="form-group">
+                        <label for="national-id">الرقم القومي:</label>
+                        <input type="text" id="national-id" required placeholder="14 رقماً" maxlength="14">
+                    </div>
+                    <div class="form-group">
+                        <label for="contact">وسيلة التواصل:</label>
+                        <select id="contact-type">
+                            <option value="whatsapp">واتساب</option>
+                            <option value="email">البريد الإلكتروني</option>
+                            <option value="facebook">فيسبوك</option>
+                        </select>
+                        <input type="text" id="contact-value" required placeholder="رقم الهاتف / البريد / رابط الملف">
+                    </div>
+                    <button type="submit" class="submit-btn">إرسال الطلب</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Certificate View Modal -->
+        <div id="certificate-view-modal" class="modal">
+            <div class="modal-content certificate-view">
+                <span class="close">&times;</span>
+                <div id="certificate-content"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>English Hero</h3>
+                <p>منصتك الشاملة لتعلم اللغة الإنجليزية</p>
+            </div>
+            <div class="footer-section">
+                <h3>تواصل معنا</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>جميع الحقوق محفوظة &copy; 2026 English Hero</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
